@@ -64,8 +64,14 @@ write_basic_package_version_file(
   COMPATIBILITY SameMajorVersion
 )
 
+add_custom_target(symlink1
+  ${CMAKE_COMMAND} -E create_symlink ${PROJECT_SOURCE_DIR}/lib/liboapi.so ${CMAKE_INSTALL_LIBDIR}/liboapi.so)
+
+add_custom_target(symlink2
+  ${CMAKE_COMMAND} -E create_symlink ${PROJECT_SOURCE_DIR}/lib/liboapi.so.4 ${CMAKE_INSTALL_LIBDIR}/liboapi.so.4)
+
 install(FILES
-  "${PROJECT_SOURCE_DIR}/lib/liboapi.so"
+  "${PROJECT_SOURCE_DIR}/lib/liboapi.so.4.1.0"
   DESTINATION ${CMAKE_INSTALL_LIBDIR}
 )
 
