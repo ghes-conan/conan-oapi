@@ -1,0 +1,76 @@
+---
+# BasedOnStyle:  Google
+Language:        Cpp
+AccessModifierOffset: -1
+ConstructorInitializerIndentWidth: 4
+AlignEscapedNewlinesLeft: true
+AlignTrailingComments: true
+AllowAllParametersOfDeclarationOnNextLine: false
+AllowShortIfStatementsOnASingleLine: true
+AllowShortLoopsOnASingleLine: true
+AllowShortFunctionsOnASingleLine: true
+AlwaysBreakTemplateDeclarations: true
+AlwaysBreakBeforeMultilineStrings: true
+BreakBeforeBinaryOperators: false
+BreakBeforeTernaryOperators: true
+BreakConstructorInitializersBeforeComma: false
+BinPackParameters: false
+ColumnLimit:     80
+ConstructorInitializerAllOnOneLineOrOnePerLine: true
+ExperimentalAutoDetectBinPacking: false
+IndentCaseLabels: true
+KeepEmptyLinesAtTheStartOfBlocks: false
+MaxEmptyLinesToKeep: 1
+NamespaceIndentation: None
+ObjCSpaceBeforeProtocolList: false
+PenaltyBreakBeforeFirstCallParameter: 1
+PenaltyBreakComment: 60
+PenaltyBreakString: 1000
+PenaltyBreakFirstLessLess: 120
+PenaltyExcessCharacter: 1000000
+PenaltyReturnTypeOnItsOwnLine: 200
+PointerAlignment: Left
+PointerBindsToType: true
+#DerivePointerBinding: true
+#DerivePointerAlignment: true
+SpacesBeforeTrailingComments: 2
+Cpp11BracedListStyle: true
+Standard:        Auto
+IndentWidth:     2
+TabWidth:        8
+UseTab:          Never
+BreakBeforeBraces: Attach
+IndentFunctionDeclarationAfterType: true
+SpacesInParentheses: false
+SpacesInAngles:  false
+SpaceInEmptyParentheses: false
+SpacesInCStyleCastParentheses: false
+SpaceAfterControlStatementKeyword: true
+SpaceBeforeAssignmentOperators: true
+ContinuationIndentWidth: 4
+IncludeCategories:
+  - Regex:           'apps/.*/.*'
+    Priority:        2
+  - Regex:           'gom/.*/.*'
+    Priority:        3
+  - Regex:           'private_cpp/.*/.*'
+    Priority:        4
+  - Regex:           'veil/.*/.*'
+    Priority:        5
+  - Regex:           'modules/.*/.*'
+    Priority:        6
+  - Regex:           'core/.*/.*'
+    Priority:        7
+  - Regex:           'venues/.*/.*'
+    Priority:        8
+  - Regex:           'velos/.*/.*'
+    Priority:        9
+  - Regex:           'base/.*/.*'
+    Priority:        10
+  - Regex:           '<boost/.*>'
+    Priority:        12
+  - Regex:           '<.*>'
+    Priority:        13
+  - Regex:           '.*'
+    Priority:        1
+...
