@@ -1,9 +1,0 @@
-[requires]
-OpenSSL/1.1.1@vatic/stable
-zlib/1.2.11@conan/stable
-
-[options]
-boost:shared=False
-
-[generators]
-cmake

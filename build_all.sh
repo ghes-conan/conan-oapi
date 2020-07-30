@@ -17,9 +17,9 @@ package="${name}/${version}@${user}/${channel}"
 
 echo "Going to build and upload ${package}"
 
-${zbuild} "conan user -c"
-${zbuild} "conan user -r=conan-vatic -p vatic devtools"
-${zbuild} "rm -rf ~/.conan/data/oapi"
+#${zbuild} "conan user -c"
+#${zbuild} "conan user -r=conan-vatic -p vatic devtools"
+#${zbuild} "rm -rf ~/.conan/data/oapi"
 ${zbuild} "conan create . ${user}/${channel} --profile=gcc -s build_type=Release --build missing --build ${package}" && echo "GCC release done"
 #${zbuild} "conan create . ${user}/${channel} --profile=gcc -s build_type=Debug --build missing --build ${package}" &&  echo "GCC debug done"
 #${zbuild} "conan create . ${user}/${channel} --profile=default -s build_type=Release --build missing --build ${package}" && echo "GCC9 release done"
