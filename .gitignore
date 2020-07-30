@@ -1,0 +1,55 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.swp
+
+# cmake related stuff
+build/
+build_hw/
+build_gcc/
+build_clang/
+build_*/
+
+# tooling
+tags
+compile_commands.json
+.gdb_history
+
+# Python runtime files
+*__pycache__*
+*.pyc*
+
+# verilog related files
+svlintrc
+
+# server logs
+logs/
